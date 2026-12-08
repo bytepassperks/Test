@@ -20,6 +20,8 @@ export interface ElectronAPI {
   // Progress events
   onDownloadProgress: (callback: (progress: unknown) => void) => () => void;
   onDownloadComplete: (callback: (result: unknown) => void) => () => void;
+  // Clipboard
+  readClipboard: () => Promise<string>;
   // File system
   selectFolder: () => Promise<{ success: boolean; path?: string }>;
   getDefaultPath: () => Promise<string>;

@@ -186,6 +186,7 @@ const mockAPI: ElectronAPI = {
   getActiveDownloads: async () => [],
   onDownloadProgress: () => () => {},
   onDownloadComplete: () => () => {},
+  readClipboard: async () => '',
   selectFolder: async () => ({ success: false }),
   getDefaultPath: async () => '/tmp',
   openFileLocation: async () => ({ success: true }),
